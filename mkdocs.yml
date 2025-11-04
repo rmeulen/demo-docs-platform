@@ -1,0 +1,87 @@
+site_name: Platform Engineering Documentation
+site_description: Comprehensive guide to Platform Engineering, DevOps, DORA Metrics, and Customer-Centric Design
+site_author: Platform Engineering Team
+site_url: https://rmeulen.github.io/demo-docs-platform/
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - search.highlight
+    - search.share
+    - toc.follow
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+
+nav:
+  - Home: index.md
+  - Platform Engineering:
+      - Overview: platform-engineering/index.md
+      - Platform as a Product: platform-engineering/platform-as-product.md
+      - Self-Service Capabilities: platform-engineering/self-service.md
+      - Golden Paths: platform-engineering/golden-paths.md
+      - Internal Developer Portal: platform-engineering/developer-portal.md
+  - DevOps Practices:
+      - Overview: devops-practices/index.md
+      - Continuous Integration: devops-practices/continuous-integration.md
+      - Continuous Delivery: devops-practices/continuous-delivery.md
+      - Infrastructure as Code: devops-practices/infrastructure-as-code.md
+      - Monitoring and Observability: devops-practices/monitoring-observability.md
+      - DevSecOps: devops-practices/devsecops.md
+  - DORA Metrics:
+      - Overview: dora-metrics/index.md
+      - Deployment Frequency: dora-metrics/deployment-frequency.md
+      - Lead Time for Changes: dora-metrics/lead-time.md
+      - Change Failure Rate: dora-metrics/change-failure-rate.md
+      - Time to Restore Service: dora-metrics/time-to-restore.md
+      - Measuring and Improving: dora-metrics/measuring-improving.md
+  - Customer-Centric Design:
+      - Overview: customer-centric-design/index.md
+      - Understanding Users: customer-centric-design/understanding-users.md
+      - Developer Experience: customer-centric-design/developer-experience.md
+      - Platform Metrics: customer-centric-design/platform-metrics.md
+      - Feedback Loops: customer-centric-design/feedback-loops.md
+      - Building Trust: customer-centric-design/building-trust.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/rmeulen/demo-docs-platform
+
+copyright: Copyright &copy; 2025 Platform Engineering Documentation
